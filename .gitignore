@@ -1,0 +1,7 @@
+src/_pycache_
+tests/_pycache_
+/.vscode
+/.venv
+/.hypothesis
+/.kiro
+*.pyc
